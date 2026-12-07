@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-  "version": "1.4.10.131",
+  "version": "1.4.10.132",
   "description": "WireGuard mesh VPN — Windows client",
   "homepage": "https://rabtly.cloud",
   "license": "Proprietary",
@@ -14,8 +14,8 @@
   ],
   "architecture": {
     "64bit": {
-      "url": "https://dl.rabtly.cloud/v1.4.10.131/rabtly_windows_amd64.exe",
-      "hash": "71548ced78d9c5d4437ee8fd53682559c792613a855878de7c41fdadbc3219df",
+      "url": "https://dl.rabtly.cloud/v1.4.10.132/rabtly_windows_amd64.exe",
+      "hash": "4bd8ae639c00d6d07380fd19d62cc702eb4b1c95abdeeaf13a451e72493569c4",
       "bin": [
         [
           "rabtly_windows_amd64.exe",
